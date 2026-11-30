@@ -1,7 +1,8 @@
 {
-  "lastRunAt": "2026-11-27T17:32:54.799Z",
-  "lastPostedDate": "2026-11-27",
+  "lastRunAt": "2026-11-30T19:33:01.485Z",
+  "lastPostedDate": "2026-11-30",
   "seenIds": [
+    "merchant:https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider",
     "dev:https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
     "merchant:https://changelog.shopify.com/posts/get-more-evidence-for-chargebacks-on-agentic-orders",
     "merchant:https://changelog.shopify.com/posts/choose-which-staff-get-chargeback-notifications",
