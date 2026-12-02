@@ -1,7 +1,9 @@
 {
-  "lastRunAt": "2026-11-30T19:33:01.485Z",
-  "lastPostedDate": "2026-11-30",
+  "lastRunAt": "2026-12-02T03:11:05.916Z",
+  "lastPostedDate": "2026-12-02",
   "seenIds": [
+    "dev:https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone",
+    "merchant:https://changelog.shopify.com/posts/offer-dhl-and-chronopost-pickup-points-in-germany-and-france",
     "merchant:https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider",
     "dev:https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
     "merchant:https://changelog.shopify.com/posts/get-more-evidence-for-chargebacks-on-agentic-orders",
