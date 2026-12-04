@@ -1,7 +1,11 @@
 {
-  "lastRunAt": "2026-12-03T07:55:22.253Z",
-  "lastPostedDate": "2026-12-03",
+  "lastRunAt": "2026-12-04T15:08:49.205Z",
+  "lastPostedDate": "2026-12-04",
   "seenIds": [
+    "dev:https://shopify.dev/changelog/timestamp-whole-seconds",
+    "dev:https://shopify.dev/changelog/app-security-updates-new-protections-on-the-way",
+    "dev:https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit",
+    "dev:https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets",
     "dev:https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs",
     "dev:https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets",
     "dev:https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group",
@@ -9,6 +13,7 @@
     "dev:https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone",
     "merchant:https://changelog.shopify.com/posts/offer-dhl-and-chronopost-pickup-points-in-germany-and-france",
     "merchant:https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider",
+    "dev:https://shopify.dev/changelog/theme-edit-changes-in-the-rollouts-api",
     "dev:https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
     "merchant:https://changelog.shopify.com/posts/get-more-evidence-for-chargebacks-on-agentic-orders",
     "merchant:https://changelog.shopify.com/posts/choose-which-staff-get-chargeback-notifications",
