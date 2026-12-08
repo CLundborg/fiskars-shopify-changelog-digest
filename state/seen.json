@@ -1,7 +1,8 @@
 {
-  "lastRunAt": "2026-12-07T19:58:33.974Z",
-  "lastPostedDate": "2026-12-07",
+  "lastRunAt": "2026-12-08T18:52:05.700Z",
+  "lastPostedDate": "2026-12-08",
   "seenIds": [
+    "dev:https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets",
     "dev:https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations",
     "merchant:https://changelog.shopify.com/posts/apple-pay-available-in-checkout-on-non-safari-browsers",
     "dev:https://shopify.dev/changelog/first-sign-in-form-redirect-and-return_to-parameter-for-customer-accounts",
