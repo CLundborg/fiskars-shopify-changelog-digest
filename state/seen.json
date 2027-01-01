@@ -1,7 +1,8 @@
 {
-  "lastRunAt": "2026-12-31T15:31:10.224Z",
-  "lastPostedDate": "2026-12-23",
+  "lastRunAt": "2027-01-01T15:12:07.533Z",
+  "lastPostedDate": "2027-01-01",
   "seenIds": [
+    "dev:https://shopify.dev/changelog/zone-markets-in-the-admin-api",
     "dev:https://shopify.dev/changelog/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027",
     "dev:https://shopify.dev/changelog/inventory-mutations-reject-document-uris-longer-than-255-characters",
     "merchant:https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset",
